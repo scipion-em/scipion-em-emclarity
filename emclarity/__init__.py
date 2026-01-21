@@ -28,6 +28,7 @@ import os
 
 import pwem
 import pyworkflow as pw
+from pyworkflow import TOMO
 from pyworkflow.utils import Environ
 from .constants import *
 import imod as imodplugin
@@ -41,6 +42,7 @@ _references = ['himes2018']
 class Plugin(pwem.Plugin):
     _homeVar = EMCLARITY_HOME
     _pathVars = [EMCLARITY_HOME]
+    _processingField = [TOMO]
 
     @classmethod
     def _defineVariables(cls):
